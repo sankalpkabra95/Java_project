@@ -1,0 +1,15 @@
+[2026-04-07 10:00:01] [INFO] System initialized successfully.
+[2026-04-07 10:00:05] [INFO] Database connection pool established (max=50).
+[2026-04-07 10:02:15] [DEBUG] Scanning incoming traffic on port 8080...
+[2026-04-07 10:05:30] [WARN] High memory usage detected: 85% of heap.
+[2026-04-07 10:05:45] [INFO] Garbage collection triggered. Memory reclaimed.
+[2026-04-07 10:10:00] [ERROR] NullPointerException at com.logpulse.processor.LogParser.parseLine(LogParser.java:42)
+[2026-04-07 10:10:05] [ERROR] Failed to process log chunk: Chunk-10293
+[2026-04-07 10:12:00] [INFO] User login success: admin@logpulse.com
+[2026-04-07 10:15:00] [WARN] API latency spiked to 450ms for /api/v1/query
+[2026-04-07 10:20:00] [FATAL] Critical failure: Disk space exhausted on /var/logs
+[2026-04-07 10:20:05] [INFO] System entering emergency shutdown mode.
+[2026-04-07 10:22:15] [INFO] LogPulse node-1 restarting...
+[2026-04-07 10:25:30] [INFO] Connection to Kafka cluster restored.
+[2026-04-07 10:30:00] [DEBUG] Auth token validated for request_id: 9a2b1c
+[2026-04-07 10:35:00] [ERROR] Timeout exception while connecting to Elasticsearch cluster at 10.0.0.5:9200
